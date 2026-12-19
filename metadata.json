@@ -1,0 +1,6 @@
+{
+  "name": "SUN AI",
+  "description": "AI-powered inappropriate content blocker with automatic safe home redirect, incognito protection status, and English, Hindi, and Bengali support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
