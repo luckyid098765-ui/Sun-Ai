@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">SUN AI</string>
+    <string name="accessibility_service_label">SUN AI Content Guard</string>
+    <string name="accessibility_service_description">Detects adult websites, sexually explicit or inappropriate video search queries, and incognito browsing in supported browsers and video apps so SUN AI can immediately block content and redirect you to a safe home screen. Operates at device level regardless of which Google/Gmail account is signed in.</string>
+    <string name="device_admin_label">SUN AI Protection Guard</string>
+    <string name="device_admin_description">Helps prevent accidental disabling of SUN AI content protection. Authorized Android device administration does not make an ordinary user-installed app permanently unremovable.</string>
+    <string name="vpn_service_label">SUN AI Safe DNS Shield</string>
+    <string name="vpn_channel_name">SUN AI Protection Status</string>
+    <string name="vpn_channel_description">Shows ongoing status for SUN AI local DNS filtering and SafeSearch protection.</string>
+    <string name="block_alert_channel_name">SUN AI Blocked Content Alerts</string>
+    <string name="block_alert_channel_description">Notifies when inappropriate websites or explicit searches are blocked.</string>
+    <string name="default_blocking_message">Oops! Not Again. SUN AI Has Blocked This Content. Stay Focused on Your Goals!</string>
 </resources>
